@@ -1,4 +1,5 @@
 # 🛡️ DNS-Based Network Protection System Using BIND9 and RPZ
+**Lab environment built in VirtualBox for a course at ISIMa; the VMs were deleted afterwards, so this repository keeps the documentation.**
 
 A Linux-based DNS filtering solution designed to protect network clients against unwanted and potentially malicious domains using **BIND9**, **Response Policy Zones (RPZ)**, and automated blocklist updates.
 
